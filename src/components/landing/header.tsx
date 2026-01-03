@@ -18,13 +18,17 @@ export function Header() {
         <div className="flex flex-1 items-center justify-end space-x-2">
           <nav className="flex items-center gap-2">
             <Button variant="ghost" asChild>
-                <Link href="/code-quality-assistant">
-                    <Code className="mr-2 h-4 w-4" />
-                    Asistente de IA
+                <Link href="#services">
+                    Servicios
+                </Link>
+            </Button>
+            <Button variant="ghost" asChild>
+                <Link href="#workflow">
+                    Proceso
                 </Link>
             </Button>
             <Button asChild>
-                <Link href="#contact">Contacto</Link>
+                <Link href="#contact">Hablemos</Link>
             </Button>
           </nav>
         </div>
