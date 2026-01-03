@@ -115,7 +115,7 @@ export function Contact() {
                       </FormItem>
                     )}
                   />
-                  <Button type="submit" size="lg" className="w-full">
+                  <Button type="submit" size="lg" className="w-full" variant="secondary">
                     Enviar Consulta
                   </Button>
                 </form>

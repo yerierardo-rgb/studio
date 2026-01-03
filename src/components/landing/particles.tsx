@@ -12,13 +12,31 @@ type ParticlesProps = {
   color?: string;
 };
 
+// Helper to parse HSL string
+const parseHsl = (hslStr: string | undefined) => {
+  if (!hslStr) return { h: 0, s: 0, l: 0 };
+  const [h, s, l] = hslStr.match(/\d+/g)?.map(Number) || [0, 0, 0];
+  return { h, s, l };
+};
+
+// Helper to convert HSL to RGB
+const hslToRgb = (h: number, s: number, l: number) => {
+  s /= 100;
+  l /= 100;
+  const k = (n: number) => (n + h / 30) % 12;
+  const a = s * Math.min(l, 1 - l);
+  const f = (n: number) => l - a * Math.max(-1, Math.min(k(n) - 3, 9 - k(n), 1));
+  return [255 * f(0), 255 * f(8), 255 * f(4)];
+};
+
+
 export function Particles({
   className,
   quantity = 30,
   staticity = 50,
   ease = 50,
   refresh = false,
-  color = '#ffffff',
+  color,
 }: ParticlesProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const canvasContainerRef = useRef<HTMLDivElement>(null);
@@ -28,6 +46,30 @@ export function Particles({
   const mouse = useRef<{ x: number; y: number; isDown: boolean }>({ x: 0, y: 0, isDown: false });
   const canvasSize = useRef<{ w: number; h: number }>({ w: 0, h: 0 });
   const dpr = typeof window !== 'undefined' ? window.devicePixelRatio : 1;
+
+  const [rgbColor, setRgbColor] = React.useState('0, 0, 0');
+
+  useEffect(() => {
+    if (color) {
+      if (color.startsWith('hsl')) {
+        // We need to get the computed style
+        const el = document.createElement('div');
+        el.style.color = color;
+        document.body.appendChild(el);
+        const computedColor = window.getComputedStyle(el).color;
+        document.body.removeChild(el);
+        const rgb = computedColor.match(/\d+/g);
+        if (rgb) {
+          setRgbColor(rgb.join(', '));
+        }
+      } else if (color.startsWith('#')) {
+         const r = parseInt(color.slice(1, 3), 16);
+         const g = parseInt(color.slice(3, 5), 16);
+         const b = parseInt(color.slice(5, 7), 16);
+         setRgbColor(`${r}, ${g}, ${b}`);
+      }
+    }
+  }, [color]);
 
   useEffect(() => {
     if (canvasRef.current) {
@@ -40,11 +82,11 @@ export function Particles({
     return () => {
       window.removeEventListener('resize', initCanvas);
     };
-  }, []);
+  }, [rgbColor]);
 
   useEffect(() => {
     initCanvas();
-  }, [refresh]);
+  }, [refresh, rgbColor]);
 
   const initCanvas = () => {
     resizeCanvas();
@@ -123,7 +165,7 @@ export function Particles({
       context.current.translate(translateX, translateY);
       context.current.beginPath();
       context.current.arc(x, y, size, 0, 2 * Math.PI);
-      context.current.fillStyle = `rgba(${parseInt(color.slice(1, 3), 16)}, ${parseInt(color.slice(3, 5), 16)}, ${parseInt(color.slice(5, 7), 16)}, ${alpha})`;
+      context.current.fillStyle = `rgba(${rgbColor}, ${alpha})`;
       context.current.fill();
       context.current.setTransform(dpr, 0, 0, dpr, 0, 0);
 

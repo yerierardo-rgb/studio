@@ -11,13 +11,13 @@ export function Hero() {
         className="absolute inset-0 -z-10"
         style={{
           background:
-            'radial-gradient(ellipse 50% 40% at 50% 30%, hsla(173, 65%, 40%, 0.2), transparent)',
+            'radial-gradient(ellipse 50% 40% at 50% 30%, hsl(var(--primary) / 0.1), transparent)',
         }}
       />
       <Particles
         className="absolute inset-0 -z-10"
         quantity={50}
-        color="#22A595"
+        color="hsl(var(--primary))"
       />
       <div className="container mx-auto px-4 md:px-6">
         <div className="relative z-10 flex flex-col items-center space-y-6 text-center">
@@ -30,7 +30,7 @@ export function Hero() {
             </p>
           </div>
           <div className="space-x-4">
-            <Button asChild size="lg">
+            <Button asChild size="lg" variant="secondary">
               <Link href="#contact">
                 Empezar Proyecto
                 <ArrowRight className="ml-2 h-5 w-5" />
