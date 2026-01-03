@@ -9,7 +9,7 @@ export function Hero() {
       <Particles
         className="absolute inset-0 -z-10"
         quantity={50}
-        color="hsl(var(--primary))"
+        color="hsl(173 58% 39%)"
       />
       <div className="container mx-auto px-4 md:px-6">
         <div className="relative z-10 flex flex-col items-center space-y-6 text-center">
