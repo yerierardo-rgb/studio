@@ -5,7 +5,15 @@ import { Particles } from './particles';
 
 export function Hero() {
   return (
-    <section className="relative w-full overflow-hidden bg-gradient-to-b from-background via-background to-transparent py-20 md:py-32 lg:py-40 xl:py-48">
+    <section className="relative w-full overflow-hidden bg-background py-20 md:py-32 lg:py-40 xl:py-48">
+      <div className="absolute inset-0 -z-20 bg-gradient-to-t from-background via-background/80 to-background" />
+      <div
+        className="absolute inset-0 -z-10"
+        style={{
+          background:
+            'radial-gradient(ellipse 50% 40% at 50% 30%, hsla(173, 65%, 40%, 0.2), transparent)',
+        }}
+      />
       <Particles
         className="absolute inset-0 -z-10"
         quantity={50}
