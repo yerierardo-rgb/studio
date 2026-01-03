@@ -17,8 +17,8 @@ import { useToast } from '@/hooks/use-toast';
 
 
 const formSchema = z.object({
-  code: z.string().min(50, 'Please enter at least 50 characters of code.'),
-  language: z.string({ required_error: 'Please select a language.' }),
+  code: z.string().min(50, 'Por favor, introduce al menos 50 caracteres de código.'),
+  language: z.string({ required_error: 'Por favor, selecciona un lenguaje.' }),
 });
 
 type FormValues = z.infer<typeof formSchema>;
@@ -46,8 +46,8 @@ export default function CodeQualityAssistantPage() {
     } else {
       toast({
         variant: 'destructive',
-        title: 'An error occurred',
-        description: result.error || 'An unknown error occurred.',
+        title: 'Ocurrió un error',
+        description: result.error || 'Ocurrió un error desconocido.',
       });
     }
   }
@@ -58,15 +58,15 @@ export default function CodeQualityAssistantPage() {
         <Header />
         <main className="flex min-h-[calc(100vh_-_theme(spacing.14))] flex-1 flex-col gap-4 bg-muted/40 p-4 md:gap-8 md:p-10">
           <div className="mx-auto grid w-full max-w-6xl gap-2">
-            <h1 className="font-headline text-3xl font-semibold">Code Quality Assistant</h1>
+            <h1 className="font-headline text-3xl font-semibold">Asistente de Calidad de Código</h1>
             <p className="text-muted-foreground">
-              Paste your code below to get AI-powered feedback on readability and best practices.
+              Pega tu código a continuación para obtener feedback sobre legibilidad y buenas prácticas impulsado por IA.
             </p>
           </div>
           <div className="mx-auto grid w-full max-w-6xl items-start gap-6">
             <Card>
               <CardHeader>
-                <CardTitle>Analyze Your Code</CardTitle>
+                <CardTitle>Analiza tu Código</CardTitle>
               </CardHeader>
               <CardContent>
                 <Form {...form}>
@@ -76,11 +76,11 @@ export default function CodeQualityAssistantPage() {
                       name="language"
                       render={({ field }) => (
                         <FormItem className="w-full md:w-1/3">
-                          <FormLabel>Language</FormLabel>
+                          <FormLabel>Lenguaje</FormLabel>
                           <Select onValueChange={field.onChange} defaultValue={field.value}>
                             <FormControl>
                               <SelectTrigger>
-                                <SelectValue placeholder="Select a language" />
+                                <SelectValue placeholder="Selecciona un lenguaje" />
                               </SelectTrigger>
                             </FormControl>
                             <SelectContent>
@@ -100,10 +100,10 @@ export default function CodeQualityAssistantPage() {
                       name="code"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>Code</FormLabel>
+                          <FormLabel>Código</FormLabel>
                           <FormControl>
                             <Textarea
-                              placeholder="Paste your code here..."
+                              placeholder="Pega tu código aquí..."
                               className="min-h-[250px] font-code"
                               {...field}
                             />
@@ -114,7 +114,7 @@ export default function CodeQualityAssistantPage() {
                     />
                     <Button type="submit" disabled={isLoading}>
                       {isLoading && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
-                      Analyze Code
+                      Analizar Código
                     </Button>
                   </form>
                 </Form>
@@ -130,8 +130,8 @@ export default function CodeQualityAssistantPage() {
             {feedback && (
               <Card>
                 <CardHeader>
-                  <CardTitle>AI Feedback</CardTitle>
-                  <CardDescription>Here's the analysis of your code.</CardDescription>
+                  <CardTitle>Feedback de la IA</CardTitle>
+                  <CardDescription>Este es el análisis de tu código.</CardDescription>
                 </CardHeader>
                 <CardContent>
                     <div className="text-sm text-foreground p-4 bg-muted/50 rounded-lg">

@@ -3,18 +3,18 @@ import { MessageSquare, CodeXml, CheckCircle } from 'lucide-react';
 const steps = [
   {
     icon: <MessageSquare className="h-12 w-12 text-primary" />,
-    title: '1. Consultation',
-    description: "We start by understanding your needs, goals, and vision for your new website.",
+    title: '1. Consulta',
+    description: "Empezamos por entender tus necesidades, objetivos y visión para tu nuevo sitio web.",
   },
   {
     icon: <CodeXml className="h-12 w-12 text-primary" />,
-    title: '2. Development',
-    description: "Our team gets to work, building a fast, responsive, and beautiful website from scratch.",
+    title: '2. Desarrollo',
+    description: "Nuestro equipo se pone a trabajar, construyendo un sitio web rápido, responsivo y hermoso desde cero.",
   },
   {
     icon: <CheckCircle className="h-12 w-12 text-primary" />,
-    title: '3. Launch & Support',
-    description: "We launch your site and provide ongoing support to ensure everything runs smoothly.",
+    title: '3. Lanzamiento y Soporte',
+    description: "Lanzamos tu sitio y brindamos soporte continuo para asegurar que todo funcione sin problemas.",
   },
 ];
 
@@ -24,10 +24,10 @@ export function Workflow() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
-            <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Our Process</div>
-            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">How It Works</h2>
+            <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Nuestro Proceso</div>
+            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">Cómo Funciona</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              A simple, transparent process to bring your vision to life.
+              Un proceso simple y transparente para hacer realidad tu visión.
             </p>
           </div>
         </div>

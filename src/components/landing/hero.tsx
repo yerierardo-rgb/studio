@@ -10,16 +10,16 @@ export function Hero() {
           <div className="flex flex-col justify-center space-y-4 text-center">
             <div className="space-y-2">
               <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
-                Your Professional Website, Made Simple
+                Tu Sitio Web Profesional, Hecho Sencillo
               </h1>
               <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl">
-                We build clean, modern, and fast websites for businesses and professionals who want to make a great first impression.
+                Construimos sitios web limpios, modernos y rápidos para empresas y profesionales que quieren causar una excelente primera impresión.
               </p>
             </div>
             <div className="mx-auto w-full max-w-sm space-y-2">
                  <Button asChild size="lg" className="w-full sm:w-auto">
                     <Link href="#contact">
-                        Get in Touch
+                        Ponte en Contacto
                         <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                 </Button>

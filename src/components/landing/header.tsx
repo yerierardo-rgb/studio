@@ -20,11 +20,11 @@ export function Header() {
             <Button variant="ghost" asChild>
                 <Link href="/code-quality-assistant">
                     <Code className="mr-2 h-4 w-4" />
-                    AI Assistant
+                    Asistente de IA
                 </Link>
             </Button>
             <Button asChild>
-                <Link href="#contact">Contact</Link>
+                <Link href="#contact">Contacto</Link>
             </Button>
           </nav>
         </div>

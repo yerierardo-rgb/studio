@@ -18,16 +18,16 @@ export function Contact() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
-            Ready to Start?
+            ¿Listo para Empezar?
           </h2>
           <p className="mt-4 text-muted-foreground md:text-xl">
-            Let's build something amazing together. Reach out for a free consultation.
+            Construyamos algo increíble juntos. Contáctanos para una consulta gratuita.
           </p>
           <div className="mt-8">
             <Button asChild size="lg">
               <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer">
                 <WhatsAppIcon className="mr-2 h-6 w-6 fill-current" />
-                Chat on WhatsApp
+                Chatea por WhatsApp
               </a>
             </Button>
           </div>

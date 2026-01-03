@@ -4,18 +4,18 @@ import { Briefcase, User, Rocket } from 'lucide-react';
 const services = [
   {
     icon: <Briefcase className="h-10 w-10 text-primary" />,
-    title: 'Business Websites',
-    description: 'Professional, elegant websites to establish your online presence and attract more customers.',
+    title: 'Sitios Web para Negocios',
+    description: 'Sitios web profesionales y elegantes para establecer tu presencia en línea y atraer más clientes.',
   },
   {
     icon: <User className="h-10 w-10 text-primary" />,
-    title: 'Professional Portfolios',
-    description: 'Showcase your work and skills with a custom-designed portfolio that stands out.',
+    title: 'Portafolios Profesionales',
+    description: 'Muestra tu trabajo y habilidades con un portafolio diseñado a medida que te haga destacar.',
   },
   {
     icon: <Rocket className="h-10 w-10 text-primary" />,
-    title: 'Landing Pages',
-    description: 'High-converting landing pages for your products or services, optimized for performance.',
+    title: 'Páginas de Aterrizaje',
+    description: 'Páginas de aterrizaje de alta conversión para tus productos o servicios, optimizadas para el rendimiento.',
   },
 ];
 
@@ -25,10 +25,10 @@ export function Services() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
-            <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Our Services</div>
-            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">What We Offer</h2>
+            <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Nuestros Servicios</div>
+            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">Lo Que Ofrecemos</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              We focus on what matters: clean design, fast performance, and a seamless user experience.
+              Nos enfocamos en lo que importa: diseño limpio, rendimiento rápido y una experiencia de usuario perfecta.
             </p>
           </div>
         </div>

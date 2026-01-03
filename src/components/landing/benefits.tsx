@@ -4,23 +4,23 @@ import { Card, CardTitle, CardDescription } from '@/components/ui/card';
 const benefits = [
   {
     icon: <Palette className="h-8 w-8" />,
-    title: 'Professional Design',
-    description: 'A modern, clean aesthetic that builds trust and credibility.',
+    title: 'Diseño Profesional',
+    description: 'Una estética moderna y limpia que genera confianza y credibilidad.',
   },
   {
     icon: <Zap className="h-8 w-8" />,
-    title: 'Blazing Fast Speed',
-    description: 'Optimized for performance to keep your visitors engaged.',
+    title: 'Velocidad Increíble',
+    description: 'Optimizado para el rendimiento para mantener a tus visitantes enganchados.',
   },
   {
     icon: <ThumbsUp className="h-8 w-8" />,
-    title: 'Easy to Use',
-    description: 'Intuitive navigation for a seamless user experience on any device.',
+    title: 'Fácil de Usar',
+    description: 'Navegación intuitiva para una experiencia de usuario fluida en cualquier dispositivo.',
   },
   {
     icon: <TrendingUp className="h-8 w-8" />,
-    title: 'SEO Ready',
-    description: 'Built with search engine best practices to improve your visibility.',
+    title: 'Preparado para SEO',
+    description: 'Construido con las mejores prácticas de motores de búsqueda para mejorar tu visibilidad.',
   },
 ];
 
@@ -30,10 +30,10 @@ export function Benefits() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
-            <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">Why Choose Us?</div>
-            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">The CreandoTuWeb Advantage</h2>
+            <div className="inline-block rounded-lg bg-muted px-3 py-1 text-sm">¿Por Qué Elegirnos?</div>
+            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">La Ventaja de CreandoTuWeb</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              We don't just build websites, we build tools for your success.
+              No solo construimos sitios web, construimos herramientas para tu éxito.
             </p>
           </div>
         </div>

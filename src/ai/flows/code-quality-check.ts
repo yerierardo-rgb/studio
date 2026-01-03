@@ -12,14 +12,14 @@ import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
 
 const CodeQualityCheckInputSchema = z.object({
-  code: z.string().describe('The code to be analyzed.'),
-  language: z.string().describe('The programming language of the code.'),
+  code: z.string().describe('El código a analizar.'),
+  language: z.string().describe('El lenguaje de programación del código.'),
 });
 
 export type CodeQualityCheckInput = z.infer<typeof CodeQualityCheckInputSchema>;
 
 const CodeQualityCheckOutputSchema = z.object({
-  feedback: z.string().describe('Feedback on the code readability and best practices.'),
+  feedback: z.string().describe('Feedback sobre la legibilidad del código y las mejores prácticas.'),
 });
 
 export type CodeQualityCheckOutput = z.infer<typeof CodeQualityCheckOutputSchema>;
@@ -32,11 +32,11 @@ const codeQualityCheckPrompt = ai.definePrompt({
   name: 'codeQualityCheckPrompt',
   input: {schema: CodeQualityCheckInputSchema},
   output: {schema: CodeQualityCheckOutputSchema},
-  prompt: `You are a code quality expert. Analyze the following code and provide feedback on its readability, adherence to best practices, and potential maintainability issues.
+  prompt: `Eres un experto en calidad de código. Analiza el siguiente código y proporciona comentarios sobre su legibilidad, cumplimiento de las mejores prácticas y posibles problemas de mantenimiento.
 
-Language: {{{language}}}
-Code:
-```{{{code}}}```
+Lenguaje: {{{language}}}
+Código:
+\`\`\`{{{code}}}\`\`\`
 `,
 });
 
