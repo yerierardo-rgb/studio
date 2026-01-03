@@ -5,11 +5,11 @@ import { Particles } from './particles';
 
 export function Hero() {
   return (
-    <section className="relative w-full overflow-hidden py-20 md:py-32 lg:py-40 xl:py-48">
+    <section className="relative w-full overflow-hidden bg-gradient-to-b from-background via-background to-transparent py-20 md:py-32 lg:py-40 xl:py-48">
       <Particles
         className="absolute inset-0 -z-10"
         quantity={50}
-        color="hsl(173 58% 39%)"
+        color="#22A595"
       />
       <div className="container mx-auto px-4 md:px-6">
         <div className="relative z-10 flex flex-col items-center space-y-6 text-center">
